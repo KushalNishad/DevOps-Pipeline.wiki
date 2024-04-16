@@ -1,3 +1,4 @@
-
+# Architecture Diagram
+Tech Innovators Inc. is poised to enhance its DevOps capabilities by integrating a comprehensive AWS pipeline solution that aligns with its current infrastructure. The proposed solution will leverage AWS services to create a seamless, serverless deployment pipeline that supports Docker containerization with Node.js applications. This pipeline will incorporate robust security practices, including container and code scanning, SAST, and dynamic application scanning, while also providing real-time notifications through email and Slack. The cost analysis will be presented in an easy-to-understand format, ensuring transparency and control over the DevOps budget.
 
 ![Case Study 2- Karl](https://github.com/KushalNishad/DevOps-Pipeline/assets/97290642/519e443a-14d6-4d84-b0ba-956087b60531)
